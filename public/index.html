@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gaming Web</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Introducción</h1>
+      <p>
+        Bienvenido a la página web del proyecto de aplicación - Desarrollo Web -
+        Corporación Universitaria de Asturias.
+      </p>
+      <p>
+        Página web básica con tema base de videojuegos, con CSS y JavaScript con
+        Express para el cliente y Node.js para el servidor.
+      </p>
+    </header>
+
+    <section class="gallery">
+      <h2>Galería de imágenes</h2>
+
+      <div class="images" id="galleryImages">
+        <img src="img/img1.jpg" alt="Juego 1" />
+        <img src="img/img2.jpg" alt="Juego 2" />
+        <img src="img/img3.jpg" alt="Juego 3" />
+      </div>
+
+      <div class="upload-container">
+        <form id="imageUploadForm" class="upload-form">
+          <input
+            type="file"
+            id="imageInput"
+            accept="image/*"
+            multiple
+            style="display: none"
+          />
+          <button type="button" id="uploadTrigger" class="upload-trigger">
+            <span class="upload-icon">+</span>
+            <span class="upload-text">Agregar imágenes</span>
+          </button>
+        </form>
+        <div id="uploadStatus" class="upload-status"></div>
+      </div>
+    </section>
+
+    <section class="comments">
+      <div class="comments-content">
+        <h2>Sección interactiva</h2>
+        <form id="commentForm">
+          <input type="text" id="username" placeholder="Nombre" required />
+          <div>
+            <textarea
+              id="message"
+              placeholder="Comentario"
+              required
+              maxlength="500"
+            ></textarea>
+            <div id="characterCounter" class="character-counter">0/500</div>
+          </div>
+          <button type="submit">Enviar</button>
+        </form>
+        <div id="commentList"></div>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
